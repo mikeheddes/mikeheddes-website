@@ -39,6 +39,7 @@ export const PUBLICATIONS: PublicationData[] = [
     id: "duodiscover",
     title:
       "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck",
+    venue: "International Conference on Learning Representations (ICLR), 2027",
     authors: [
       "Shubham Agarwal",
       "Akshat Gupta",
@@ -65,8 +66,8 @@ export const PUBLICATIONS: PublicationData[] = [
       "Nanyun Peng",
       "Chun-Liang Li",
     ],
-    year: "2026",
-    links: [{ label: "Preprint", href: "https://arxiv.org/abs/2610.17184" }],
+    year: "2027",
+    links: [{ label: "Publication", href: "https://arxiv.org/abs/2610.17184" }],
   },
   {
     id: "tensor-contraction-sketches",
